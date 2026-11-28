@@ -94,6 +94,6 @@ ORDER BY impact DESC;
 
 ## 📫 Connect With Me
 
-Working on something interesting with data? [Message me on LinkedIn](https://www.linkedin.com/in/krunal-vaghasiya-%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-85187932b/) or browse my [portfolio](https://ynkrunal.github.io/).
+Working on something interesting with data? [Message me on LinkedIn]((https://www.linkedin.com/in/krunal-vaghasiya-85187932b/)) or browse my [portfolio](https://ynkrunal.github.io/).
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
