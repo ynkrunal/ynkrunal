@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://ynkrunal.github.io/"><img src="https://img.shields.io/badge/Portfolio-ynkrunal.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/krunal-vaghasiya-%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-85187932b/"><img src="https://img.shields.io/badge/LinkedIn-Krunal_Vaghasiya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/krunal-vaghasiya-85187932b/"><img src="https://img.shields.io/badge/LinkedIn-Krunal_Vaghasiya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://public.tableau.com/app/profile/krunal.vaghasiya"><img src="https://img.shields.io/badge/Tableau_Public-Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"/></a>
 </p>
 
@@ -94,6 +94,6 @@ ORDER BY impact DESC;
 
 ## 📫 Connect With Me
 
-Working on something interesting with data? [Message me on LinkedIn]((https://www.linkedin.com/in/krunal-vaghasiya-85187932b/)) or browse my [portfolio](https://ynkrunal.github.io/).
+Working on something interesting with data? [Message me on LinkedIn](https://www.linkedin.com/in/krunal-vaghasiya-85187932b/) or browse my [portfolio](https://ynkrunal.github.io/).
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
